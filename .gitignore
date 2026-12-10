@@ -19,4 +19,5 @@ dist/
 mlflow.db
 .ipynb_checkpoints/
 mlruns/
-WA_Fn-UseC_-Telco-Customer-Churn.csv
+data/
+
