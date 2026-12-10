@@ -10,7 +10,7 @@ df['TotalCharges'] = pd.to_numeric(df['TotalCharges'], errors='coerce')
 
 # Valeurs manquantes dans la colonne 'TotalCharges'
 # cf. EDA
-df['TotalCharges'] = df['TotalCharges'].dropna()
+df = df.dropna(subset=['TotalCharges'])
 
 # Drop customerID, n'apporte pas d'infos
 df = df.drop('customerID', axis=1)
