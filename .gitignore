@@ -20,3 +20,8 @@ mlflow.db
 .ipynb_checkpoints/
 mlruns/
 WA_Fn-UseC_-Telco-Customer-Churn.csv
+mlartifacts/
+confusion_matrix.png
+confusion_matrix_final.png
+roc_curve.png
+roc_curve_final.png
