@@ -9,7 +9,8 @@ df = pd.read_csv(r"data/WA_Fn-UseC_-Telco-Customer-Churn.csv")
 df['TotalCharges'] = pd.to_numeric(df['TotalCharges'], errors='coerce')
 
 # Valeurs manquantes dans la colonne 'TotalCharges'
-df['TotalCharges'] = df['TotalCharges'].fillna(df['TotalCharges'].median())
+# cf. EDA
+df['TotalCharges'] = df['TotalCharges'].dropna()
 
 # Drop customerID, n'apporte pas d'infos
 df = df.drop('customerID', axis=1)
